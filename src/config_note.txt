@@ -1,0 +1,1 @@
+Salary threshold check: 50000
