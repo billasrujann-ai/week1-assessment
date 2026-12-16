@@ -1,4 +1,4 @@
-# Week 1 Assessment
+# Week 1 Assessment - Feature Analysis
 
 ## Setup Steps
 1. Clone the repository and switch to eature/analysis.
